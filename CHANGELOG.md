@@ -3,6 +3,18 @@
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 This project follows [Semantic Versioning](https://semver.org/).
 
+## 0.18.0-dev.0（2026-12-17）
+
+### 中文
+
+- 新增：在设置中明确填写外部 DSH 地址后，启动时直接通过 HTTP(S)/WSS 连接该服务，不再自动启动或接入内部 DSH，也不会因该服务暂时不可达而生成与固定端口 TLS 服务冲突的后台进程。
+- 改进：连接、证书信任与后台生命周期设置按 VS Code 机器作用域分别保存，Remote-SSH 下本地与各远程机可使用不同配置。
+
+### English
+
+- Added: When an external DSH address is explicitly configured, startup connects directly to that HTTP(S)/WSS service instead of starting or attaching to an internal DSH, and does not spawn a conflicting background process against a fixed-port TLS service while the external server is temporarily unreachable.
+- Improved: Connection, certificate trust, and background lifecycle settings are stored in VS Code's machine scope, so local and remote machines can keep different configurations under Remote-SSH.
+
 ## 0.17.1（2026-12-17）
 
 ### 中文
